@@ -5,3 +5,4 @@ hidden# pixi environments
 .pixi/*
 !.pixi/config.toml
 .DS_Store
+*.png
